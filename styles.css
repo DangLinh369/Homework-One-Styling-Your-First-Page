@@ -1,0 +1,78 @@
+/* styles.css - WD4E Intro to CSS3 - Week 1 Homework */
+
+/* Rule 3: Style the body tag - font family and font size */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Rule 4: Style the header tag - background color */
+header {
+    background-color: #1a3a5c;
+    color: #ffffff;
+    padding: 20px 30px;
+}
+
+/* Rule 5: Style the nav tag - background color */
+nav {
+    background-color: #2e6da4;
+    padding: 10px 30px;
+}
+
+/* Rule 6: Style the main tag - background color and font size */
+main {
+    background-color: #f5f0e8;
+    font-size: 1.1em;
+    padding: 30px;
+}
+
+/* Rule 7: Style the footer tag - background color */
+footer {
+    background-color: #1a3a5c;
+    color: #ffffff;
+    padding: 15px 30px;
+    text-align: center;
+}
+
+/* Rule 8: Style the li tag - display and width */
+li {
+    display: inline-block;
+    width: 120px;
+}
+
+/* Rule 9: Style the h1 tag - text alignment, font family, and color */
+h1 {
+    text-align: center;
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+    color: #ffffff;
+}
+
+/* Rule 10: Style the p tag - line height */
+p {
+    line-height: 1.8;
+}
+
+/* Additional styles for improved readability and aesthetics */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #cce0f5;
+}
+
+h2 {
+    color: #1a3a5c;
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+}
+
+footer p {
+    color: #ffffff;
+    margin: 5px 0;
+}
